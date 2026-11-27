@@ -1,5 +1,5 @@
 // Generates the three static pages (FR at /, EN at /en/, AR at /ar/) + sitemap.xml + robots.txt
-// Usage:  node _build/build.mjs        (from E:\grbsys)
+// Usage:  node _build/build.mjs        (from the repo root)
 // Edit copy in _build/template.html (French) and _build/i18n.json (EN / AR), then rebuild.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -7,7 +7,7 @@ import { fileURLToPath } from 'node:url';
 
 const B = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(B, '..');
-const SITE = 'https://grbsys.com';
+const SITE = 'https://algharbtech.ma';
 
 const template = fs.readFileSync(path.join(B, 'template.html'), 'utf8');
 const dicts = JSON.parse(fs.readFileSync(path.join(B, 'i18n.json'), 'utf8'));
@@ -75,10 +75,10 @@ function langSwitch(cur) {
 const jsonLd = JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Organization',
-  name: 'Gharb Advanced Systems & Consulting',
-  alternateName: ['GrbSys', 'الغرب للأنظمة المتطورة والاستشارات'],
+  name: 'algharbtech',
+  alternateName: ['Algharb Technologies', 'الغرب تك', 'GrbSys', 'Gharb Advanced Systems & Consulting'],
   url: `${SITE}/`,
-  email: 'contact@grbsys.com',
+  email: 'contact@algharbtech.ma',
   areaServed: 'MA',
 }).replace(/</g, '\\u003c');
 

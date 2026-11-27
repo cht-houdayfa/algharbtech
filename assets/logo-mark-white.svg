@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="48 48 336 333">
+<defs>
+<clipPath id="clip-0">
+<path clip-rule="nonzero" d="M 48 48 L 384 48 L 384 222 L 48 222 Z M 48 48 "/>
+</clipPath>
+<clipPath id="clip-1">
+<path clip-rule="nonzero" d="M 384 216 C 384 308.785156 308.785156 384 216 384 C 123.214844 384 48 308.785156 48 216 C 48 123.214844 123.214844 48 216 48 C 308.785156 48 384 123.214844 384 216 Z M 384 216 "/>
+</clipPath>
+<clipPath id="clip-2">
+<path clip-rule="nonzero" d="M 48 240 L 384 240 L 384 276 L 48 276 Z M 48 240 "/>
+</clipPath>
+<clipPath id="clip-3">
+<path clip-rule="nonzero" d="M 384 216 C 384 308.785156 308.785156 384 216 384 C 123.214844 384 48 308.785156 48 216 C 48 123.214844 123.214844 48 216 48 C 308.785156 48 384 123.214844 384 216 Z M 384 216 "/>
+</clipPath>
+</defs>
+<g clip-path="url(#clip-0)">
+<g clip-path="url(#clip-1)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 48 48 L 384 48 L 384 222 L 48 222 Z M 48 48 "/>
+</g>
+</g>
+<g clip-path="url(#clip-2)">
+<g clip-path="url(#clip-3)">
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 48 240 L 384 240 L 384 276 L 48 276 Z M 48 240 "/>
+</g>
+</g>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 102 294 L 138 294 L 138 330 L 102 330 Z M 102 294 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 150 294 L 186 294 L 186 330 L 150 330 Z M 150 294 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 198 294 L 234 294 L 234 330 L 198 330 Z M 198 294 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 246 294 L 282 294 L 282 330 L 246 330 Z M 246 294 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 294 294 L 330 294 L 330 330 L 294 330 Z M 294 294 "/>
+<path fill-rule="nonzero" fill="rgb(100%, 100%, 100%)" fill-opacity="1" d="M 198 348 L 234 348 L 234 381 L 198 381 Z M 198 348 "/>
+</svg>
