@@ -104,6 +104,7 @@ for (const [lang, cfg] of Object.entries(LANGS)) {
     '{{TITLE}}': escText(dict['meta.title']),
     '{{DESC}}': escAttr(dict['meta.desc']),
     '{{CANONICAL}}': canonical,
+    '{{OGIMAGE}}': `${SITE}/assets/og-image.png`,
     '{{HREFLANG}}': hreflang,
     '{{JSONLD}}': jsonLd,
     '{{OGLOCALE}}': ogLocale,
