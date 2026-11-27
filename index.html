@@ -68,27 +68,23 @@
                         <a href="#services" class="btn btn-outline" data-i18n="hero.cta2">Découvrir nos services</a>
                     </div>
                 </div>
-
-                <div class="hero-visual">
-                    <div class="svg-container">
-                        <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle">
-                            <title id="logoTitle" data-i18n="logo.title">Logo animé : un soleil couchant qui se dissout en pixels</title>
-                            <defs><clipPath id="sunclip"><circle cx="28" cy="28" r="28"/></clipPath></defs>
-                            <g clip-path="url(#sunclip)" fill="#ffffff">
-                                <rect x="0" y="0" width="56" height="29"/>
-                                <rect class="band" x="0" y="32" width="56" height="6"/>
-                            </g>
-                            <g fill="#3a7ca5">
-                                <rect class="px" style="--i:0" x="9" y="41" width="6" height="6"/>
-                                <rect class="px" style="--i:1" x="17" y="41" width="6" height="6"/>
-                                <rect class="px" style="--i:2" x="25" y="41" width="6" height="6"/>
-                                <rect class="px" style="--i:3" x="33" y="41" width="6" height="6"/>
-                                <rect class="px" style="--i:4" x="41" y="41" width="6" height="6"/>
-                                <rect class="px" style="--i:5" x="25" y="50" width="6" height="5.5"/>
-                            </g>
-                        </svg>
-                    </div>
-                </div>
+            </div>
+            <div class="hero-sun" aria-hidden="true">
+                <svg viewBox="0 0 56 56" xmlns="http://www.w3.org/2000/svg" focusable="false">
+                    <defs><clipPath id="sunclip-hero"><circle cx="28" cy="28" r="28"/></clipPath></defs>
+                    <g clip-path="url(#sunclip-hero)">
+                        <rect class="sun-body" x="0" y="0" width="56" height="29"/>
+                        <rect class="sun-body band" x="0" y="32" width="56" height="6"/>
+                    </g>
+                    <g class="sun-px">
+                        <rect class="px" style="--i:0" x="9" y="41" width="6" height="6"/>
+                        <rect class="px" style="--i:1" x="17" y="41" width="6" height="6"/>
+                        <rect class="px" style="--i:2" x="25" y="41" width="6" height="6"/>
+                        <rect class="px" style="--i:3" x="33" y="41" width="6" height="6"/>
+                        <rect class="px" style="--i:4" x="41" y="41" width="6" height="6"/>
+                        <rect class="px" style="--i:5" x="25" y="50" width="6" height="5.5"/>
+                    </g>
+                </svg>
             </div>
         </section>
 
