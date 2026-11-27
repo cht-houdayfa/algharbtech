@@ -96,7 +96,14 @@
     "g2.title": "Build",
     "g3.title": "Secure & run",
     "contact.call": "Call us",
-    "contact.wa": "WhatsApp"
+    "contact.wa": "WhatsApp",
+    "hero.o.title": "Our priorities",
+    "hero.o1.t": "Digitalisation & platforms",
+    "hero.o1.x": "Processes, online portals, document management",
+    "hero.o2.t": "Integration, APIs & AI",
+    "hero.o2.x": "Connect your systems and automate with AI",
+    "hero.o3.t": "Cloud & security",
+    "hero.o3.x": "Infrastructure, backups, server hardening"
   },
   "ar": {
     "meta.title": "تقنية المعلومات والتحول الرقمي بالمغرب | الغرب تك",
@@ -189,6 +196,13 @@
     "g2.title": "البناء",
     "g3.title": "تأمين الأنظمة وتشغيلها",
     "contact.call": "اتصلوا بنا",
-    "contact.wa": "واتساب"
+    "contact.wa": "واتساب",
+    "hero.o.title": "أولوياتنا",
+    "hero.o1.t": "الرقمنة والمنصات",
+    "hero.o1.x": "المساطر والبوابات الإلكترونية وتدبير الوثائق",
+    "hero.o2.t": "التكامل وواجهات API والذكاء الاصطناعي",
+    "hero.o2.x": "ربط أنظمتكم وأتمتتها بالذكاء الاصطناعي",
+    "hero.o3.t": "السحابة والأمن",
+    "hero.o3.x": "البنية التحتية والنسخ الاحتياطي وتحصين الخوادم"
   }
 }
