@@ -78,7 +78,8 @@ const jsonLd = JSON.stringify({
   name: 'algharbtech',
   alternateName: ['Algharb Technologies', 'الغرب تك', 'GrbSys', 'Gharb Advanced Systems & Consulting'],
   url: `${SITE}/`,
-  email: 'contact@algharbtech.ma',
+  email: 'info@algharbtech.ma',
+  telephone: '+212708770968',
   areaServed: 'MA',
 }).replace(/</g, '\\u003c');
 

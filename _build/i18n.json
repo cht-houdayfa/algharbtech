@@ -1,7 +1,9 @@
 {
   "fr": {
     "meta.title": "IT & transformation digitale au Maroc | algharbtech",
-    "meta.desc": "algharbtech : solutions IT et transformation digitale au Maroc. Digitalisation, intégration, IA, cybersécurité et cloud."
+    "meta.desc": "algharbtech : solutions IT et transformation digitale au Maroc. Digitalisation, intégration, IA, cybersécurité et cloud.",
+    "contact.call": "Appeler",
+    "contact.wa": "WhatsApp"
   },
   "en": {
     "meta.title": "IT & digital transformation in Morocco | algharbtech",
@@ -39,8 +41,8 @@
     "d1.i2.x": "Unified online platforms to receive, process and track requests from your customers and partners: forms, online requests, customer portals.",
     "d1.i3.t": "Electronic document management (EDM)",
     "d1.i3.x": "Secure archiving of your organisation’s records, with indexing and fast search to find documents easily and reduce the risk of loss or damage.",
-    "d2.title": "Cybersecurity & compliance",
-    "d2.i1.t": "Vulnerability assessment & penetration testing (VAPT)",
+    "d2.title": "Systems security",
+    "d2.i1.t": "Penetration testing (pentest)",
     "d2.i1.x": "Controlled attack simulations (ethical hacking), carried out with your written authorisation and within an agreed scope, to identify vulnerabilities in your systems and networks and help you fix them before they are exploited.",
     "d2.i2.t": "Incident response",
     "d2.i2.x": "An incident response plan and remediation support to contain attacks and limit their impact on your services.",
@@ -49,8 +51,6 @@
     "d3.title": "Technical assistance & managed services",
     "d3.i1.t": "Reinforcing your teams with technical expertise",
     "d3.i1.x": "Technical assistance assignments agreed with you (scope, deliverables, duration), on your premises or remotely.",
-    "d3.i2.t": "Managed IT services (outsourcing)",
-    "d3.i2.x": "Technical and administrative oversight of your IT systems, including the administration of your servers, through annual management and maintenance contracts.",
     "d3.i3.t": "On-site & remote support",
     "d3.i3.x": "We work on your premises or remotely, with hours and response times set out in the contract.",
     "d4.title": "Cloud, infrastructure & DevOps",
@@ -87,7 +87,7 @@
     "p3.title": "Resilience",
     "p3.text": "Reliable architectures designed to minimise service interruptions.",
     "contact.title": "A need or a project?",
-    "contact.text": "Tell us what you need and we will get back to you.",
+    "contact.text": "Describe your need in a few lines: call us, message us on WhatsApp or email us.",
     "contact.cta": "Email the team",
     "footer.copy": "© 2026 algharbtech. All rights reserved.",
     "footer.tag": "IT solutions & digital transformation in Morocco",
@@ -95,7 +95,9 @@
     "d4.i4.x": "Domains, test environments and deployment: a smooth, secure move to production.",
     "g1.title": "Scope",
     "g2.title": "Build",
-    "g3.title": "Secure & run"
+    "g3.title": "Secure & run",
+    "contact.call": "Call us",
+    "contact.wa": "WhatsApp"
   },
   "ar": {
     "meta.title": "تقنية المعلومات والتحول الرقمي بالمغرب | الغرب تك",
@@ -133,8 +135,8 @@
     "d1.i2.x": "منصات إلكترونية موحّدة لاستقبال طلبات عملائكم وشركائكم ومعالجتها وتتبّعها: الاستمارات، والطلبات الإلكترونية، وفضاءات العملاء.",
     "d1.i3.t": "التدبير الإلكتروني للوثائق (GED)",
     "d1.i3.x": "أرشفة مؤمَّنة للرصيد الوثائقي لمؤسستكم، مع الفهرسة والبحث السريع، لاسترجاع وثائقكم بسهولة والحدّ من مخاطر الفقدان أو التلف.",
-    "d2.title": "الأمن السيبراني والامتثال",
-    "d2.i1.t": "تقييم الثغرات واختبار الاختراق (VAPT)",
+    "d2.title": "أمن الأنظمة",
+    "d2.i1.t": "اختبار الاختراق (Pentest)",
     "d2.i1.x": "عمليات محاكاة مؤطَّرة للهجمات (اختراق أخلاقي)، تُنجَز بترخيص كتابي منكم وفي نطاق محدّد بالاتفاق معكم، لرصد الثغرات في أنظمتكم وشبكاتكم ومساعدتكم على معالجتها قبل أن تُستغَلّ.",
     "d2.i2.t": "الاستجابة للحوادث",
     "d2.i2.x": "خطة للاستجابة للحوادث ومواكبة المعالجة لاحتواء الهجمات والحدّ من أثرها على خدماتكم.",
@@ -143,8 +145,6 @@
     "d3.title": "المساعدة التقنية وتدبير الأنظمة المعلوماتية",
     "d3.i1.t": "تعزيز فرقكم بالخبرة التقنية",
     "d3.i1.x": "مهام مساعدة تقنية محدّدة بالاتفاق معكم (النطاق والمخرجات والمدة)، داخل مقراتكم أو عن بُعد.",
-    "d3.i2.t": "تدبير الأنظمة المعلوماتية وصيانتها",
-    "d3.i2.x": "إشراف تقني وإداري على أنظمتكم المعلوماتية، بما في ذلك إدارة خوادمكم، في إطار عقود سنوية للتدبير والصيانة.",
     "d3.i3.t": "الدعم التقني الميداني وعن بُعد",
     "d3.i3.x": "نتدخّل داخل مقراتكم أو عن بُعد، بأوقات وآجال تدخّل محدّدة في العقد.",
     "d4.title": "السحابة والبنية التحتية وDevOps",
@@ -181,7 +181,7 @@
     "p3.title": "المتانة",
     "p3.text": "بنى موثوقة مصمَّمة للحدّ من انقطاع الخدمة.",
     "contact.title": "لديكم احتياج أو مشروع؟",
-    "contact.text": "أخبرونا باحتياجكم وسنتواصل معكم.",
+    "contact.text": "صِفوا لنا احتياجكم في بضعة أسطر: اتصلوا بنا أو راسلونا عبر واتساب أو البريد الإلكتروني.",
     "contact.cta": "راسلونا",
     "footer.copy": "© 2026 الغرب تك. جميع الحقوق محفوظة.",
     "footer.tag": "حلول تقنية المعلومات والتحول الرقمي بالمغرب",
@@ -189,6 +189,8 @@
     "d4.i4.x": "أسماء النطاقات وبيئات الاختبار والنشر: انتقال سلس ومؤمَّن إلى بيئة الإنتاج.",
     "g1.title": "تحديد الإطار",
     "g2.title": "البناء",
-    "g3.title": "تأمين الأنظمة وتشغيلها"
+    "g3.title": "تأمين الأنظمة وتشغيلها",
+    "contact.call": "اتصلوا بنا",
+    "contact.wa": "واتساب"
   }
 }
