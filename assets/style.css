@@ -443,3 +443,11 @@ svg { display: block; }
 @media (min-width: 64rem) {
     .service-cards--3 .service-card h4 { min-height: 2lh; }
 }
+
+.footer-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-end; gap: 0.25rem 1.5rem; }
+@media (max-width: 48rem) { .footer-meta { justify-content: center; } }
+
+.footer-copy { order: 3; flex-basis: 100%; margin-top: 0.5rem; padding-top: 1rem; border-top: 1px solid rgba(255, 255, 255, 0.12); font-size: 0.85rem; }
+.footer-meta { order: 2; margin-inline-start: auto; }
+@media (max-width: 48rem) { .footer-meta { margin-inline-start: 0; flex-direction: column; } }
+@media (max-width: 48rem) { .contact-box .contact-lines { display: grid; gap: 0.35rem; } .contact-lines > span { display: none; } }
