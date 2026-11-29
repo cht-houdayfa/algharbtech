@@ -81,7 +81,18 @@ const jsonLd = JSON.stringify({
   url: `${SITE}/`,
   email: 'info@algharbtech.ma',
   telephone: '+212708770968',
-  areaServed: 'MA',
+  logo: `${SITE}/assets/apple-touch-icon.png`,
+  image: `${SITE}/assets/og-image.png`,
+  description: "Société marocaine d'ingénierie IT : digitalisation, intégration de systèmes et API, IA, cybersécurité et cloud pour PME et organisations.",
+  address: { '@type': 'PostalAddress', addressCountry: 'MA' },
+  areaServed: { '@type': 'Country', name: 'Morocco' },
+  contactPoint: {
+    '@type': 'ContactPoint',
+    contactType: 'customer service',
+    telephone: '+212708770968',
+    email: 'info@algharbtech.ma',
+    availableLanguage: ['fr', 'ar', 'en'],
+  },
 }).replace(/</g, '\\u003c');
 
 const hreflang = [
