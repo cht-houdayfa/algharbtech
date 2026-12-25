@@ -4,7 +4,7 @@
     "meta.desc": "Société marocaine d'ingénierie IT : digitalisation, API, IA, cybersécurité, cloud, maîtrise des coûts et souveraineté numérique pour PME et organisations.",
     "contact.call": "Nous appeler",
     "contact.wa": "WhatsApp",
-    "meta.ogalt": "algharbtech | الغرب تك — Solutions IT & transformation digitale"
+    "meta.ogalt": "algharbtech | الغرب تكنولوجي — Solutions IT & transformation digitale"
   },
   "en": {
     "meta.title": "IT solutions & digital transformation in Morocco | algharbtech",
@@ -124,10 +124,10 @@
     "d9.i3.x": "Setting up open-source email, file-sharing and video-conferencing solutions on infrastructure you control.",
     "d9.i4.t": "Exit strategy & access control",
     "d9.i4.x": "Open formats, documentation and an exit plan so you can change provider, with encryption keys and administrator access that stay in your hands.",
-    "meta.ogalt": "algharbtech | الغرب تك — IT solutions & digital transformation"
+    "meta.ogalt": "algharbtech | الغرب تكنولوجي — IT solutions & digital transformation"
   },
   "ar": {
-    "meta.title": "حلول تقنية المعلومات والتحول الرقمي بالمغرب | الغرب تك",
+    "meta.title": "حلول تقنية المعلومات والتحول الرقمي بالمغرب | الغرب تكنولوجي",
     "meta.desc": "شركة مغربية للهندسة المعلوماتية: الرقمنة، وواجهات البرمجة، والذكاء الاصطناعي، والأمن السيبراني، وخفض تكاليف السحابة، والسيادة الرقمية للمقاولات والمؤسسات.",
     "skip": "الانتقال إلى المحتوى الرئيسي",
     "nav.label": "التنقل الرئيسي",
@@ -145,7 +145,7 @@
     "a4.text": "مراقبة وصيانة وتحسين مستمر للحفاظ على الأداء على المدى الطويل.",
     "nav.about": "من نحن",
     "nav.contact": "تواصلوا معنا",
-    "logo.label": "algharbtech – الغرب تك، الصفحة الرئيسية",
+    "logo.label": "algharbtech – الغرب تكنولوجي، الصفحة الرئيسية",
     "lang.label": "اللغة",
     "hero.tag": "حلول تقنية المعلومات والتحول الرقمي بالمغرب",
     "hero.title": "نرقمن مساطركم، <span>ونربط أنظمتكم ونؤمّنها</span>",
@@ -199,7 +199,7 @@
     "d7.i2.x": "برامج تكوين مستمر لفائدة مهندسي فرقكم ومسؤوليها التقنيين لتمكينهم من تدبير التكنولوجيات الحديثة باستقلالية.",
     "about.eyebrow": "من نحن",
     "about.title": "مقاربة هندسية، قريبة من نشاطكم",
-    "about.text": "الغرب تك شركة مغربية للهندسة المعلوماتية والاستشارة. نساعد المقاولات الصغرى والمتوسطة والمؤسسات على رقمنة مساطرها، وربط أنظمتها وتأمينها، والتحكم في بنيتها التحتية.",
+    "about.text": "الغرب تكنولوجي شركة مغربية للهندسة المعلوماتية والاستشارة. نساعد المقاولات الصغرى والمتوسطة والمؤسسات على رقمنة مساطرها، وربط أنظمتها وتأمينها، والتحكم في بنيتها التحتية.",
     "p1.title": "مواكبة متكاملة",
     "p1.text": "من تحديد الاحتياج إلى الإطلاق، مع تواصل مباشر ودون وسطاء.",
     "p2.title": "الواقعية",
@@ -209,7 +209,7 @@
     "contact.title": "لديكم احتياج أو مشروع؟",
     "contact.text": "صِفوا لنا احتياجكم في بضعة أسطر عبر الهاتف أو واتساب أو البريد الإلكتروني، وسنعود إليكم لمناقشته واقتراح مقاربة أولية.",
     "contact.cta": "أرسلوا بريدًا إلكترونيًا",
-    "footer.copy": "© 2026 الغرب تك — Algharb Technologies. جميع الحقوق محفوظة.",
+    "footer.copy": "© 2026 الغرب تكنولوجي — Algharb Technologies. جميع الحقوق محفوظة.",
     "footer.tag": "حلول تقنية المعلومات والتحول الرقمي بالمغرب",
     "d4.i4.t": "الإطلاق الآمن في بيئة الإنتاج",
     "d4.i4.x": "أسماء النطاقات وبيئات الاختبار والنشر: انتقال سلس ومؤمَّن إلى بيئة الإنتاج.",
@@ -244,6 +244,6 @@
     "d9.i3.x": "إرساء حلول مفتوحة المصدر للبريد الإلكتروني ومشاركة الملفات والاجتماعات المرئية على بنية تحتية تتحكّمون فيها.",
     "d9.i4.t": "حرية تغيير المزوّد والتحكم في الولوج",
     "d9.i4.x": "صيغ مفتوحة وتوثيق وخطة خروج تتيح لكم تغيير المزوّد، مع بقاء مفاتيح التشفير وصلاحيات الإدارة بين أيديكم.",
-    "meta.ogalt": "algharbtech | الغرب تك — حلول تقنية المعلومات والتحول الرقمي"
+    "meta.ogalt": "algharbtech | الغرب تكنولوجي — حلول تقنية المعلومات والتحول الرقمي"
   }
 }

@@ -77,7 +77,7 @@ const jsonLd = (lang) => JSON.stringify({
   '@type': 'Organization',
   name: 'algharbtech',
   legalName: 'Algharb Technologies',
-  alternateName: ['الغرب تك', 'GrbSys', 'Gharb Advanced Systems & Consulting'],
+  alternateName: ['الغرب تكنولوجي'],
   url: `${SITE}/`,
   email: 'info@algharbtech.ma',
   telephone: '+212708770968',
