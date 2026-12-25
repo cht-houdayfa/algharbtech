@@ -72,7 +72,7 @@ function langSwitch(cur) {
   return `<nav class="lang-switch" aria-label="${escAttr(label)}">\n                    ${links.join('\n                    ')}\n                </nav>`;
 }
 
-const jsonLd = JSON.stringify({
+const jsonLd = (lang) => JSON.stringify({
   '@context': 'https://schema.org',
   '@type': 'Organization',
   name: 'algharbtech',
@@ -83,7 +83,7 @@ const jsonLd = JSON.stringify({
   telephone: '+212708770968',
   logo: `${SITE}/assets/apple-touch-icon.png`,
   image: `${SITE}/assets/og-image.png`,
-  description: "Société marocaine d'ingénierie IT : digitalisation, intégration de systèmes et API, IA, cybersécurité et cloud pour PME et organisations.",
+  description: dicts[lang]['meta.desc'],
   address: { '@type': 'PostalAddress', addressCountry: 'MA' },
   areaServed: { '@type': 'Country', name: 'Morocco' },
   contactPoint: {
@@ -117,7 +117,8 @@ for (const [lang, cfg] of Object.entries(LANGS)) {
     '{{CANONICAL}}': canonical,
     '{{OGIMAGE}}': `${SITE}/assets/og-image.png`,
     '{{HREFLANG}}': hreflang,
-    '{{JSONLD}}': jsonLd,
+    '{{JSONLD}}': jsonLd(lang),
+    '{{OGALT}}': escAttr(dict['meta.ogalt']),
     '{{OGLOCALE}}': ogLocale,
     '{{ASSETS}}': lang === 'fr' ? '' : '../',
     '{{LANGSWITCH}}': langSwitch(lang),
