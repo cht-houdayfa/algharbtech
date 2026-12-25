@@ -120,8 +120,8 @@
     "d9.i1.x": "Mapping your data, where it is hosted and which providers you rely on, to identify critical dependencies and set a prioritised roadmap.",
     "d9.i2.t": "Data hosting under your control",
     "d9.i2.x": "Hosting on your premises, with a provider in Morocco or in a private cloud, depending on how sensitive your data is and the requirements that apply to you.",
-    "d9.i3.t": "Self-hosted collaboration tools",
-    "d9.i3.x": "Setting up open-source email, file-sharing and video-conferencing solutions on infrastructure you control.",
+    "d9.i3.t": "Self-hosted file sharing",
+    "d9.i3.x": "Setting up an open-source file-sharing and synchronisation solution on infrastructure you control.",
     "d9.i4.t": "Exit strategy & access control",
     "d9.i4.x": "Open formats, documentation and an exit plan so you can change provider, with encryption keys and administrator access that stay in your hands.",
     "meta.ogalt": "algharbtech | الغرب تكنولوجي — IT solutions & digital transformation"
@@ -240,8 +240,8 @@
     "d9.i1.x": "جرد بياناتكم وأماكن استضافتها ومزوّديكم، لتحديد نقاط التبعية الحرجة ووضع خارطة طريق حسب الأولويات.",
     "d9.i2.t": "استضافة بياناتكم تحت تحكّمكم",
     "d9.i2.x": "استضافة داخل مقراتكم أو لدى مزوّد استضافة بالمغرب أو في سحابة خاصة، حسب حساسية بياناتكم والمتطلبات السارية عليكم.",
-    "d9.i3.t": "أدوات العمل التعاوني المستضافة ذاتيًا",
-    "d9.i3.x": "إرساء حلول مفتوحة المصدر للبريد الإلكتروني ومشاركة الملفات والاجتماعات المرئية على بنية تحتية تتحكّمون فيها.",
+    "d9.i3.t": "مشاركة الملفات المستضافة ذاتيًا",
+    "d9.i3.x": "إرساء حل مفتوح المصدر لمشاركة الملفات ومزامنتها على بنية تحتية تتحكّمون فيها.",
     "d9.i4.t": "حرية تغيير المزوّد والتحكم في الولوج",
     "d9.i4.x": "صيغ مفتوحة وتوثيق وخطة خروج تتيح لكم تغيير المزوّد، مع بقاء مفاتيح التشفير وصلاحيات الإدارة بين أيديكم.",
     "meta.ogalt": "algharbtech | الغرب تكنولوجي — حلول تقنية المعلومات والتحول الرقمي"
