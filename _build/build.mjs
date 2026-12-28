@@ -79,7 +79,7 @@ const jsonLd = JSON.stringify({
   legalName: 'Algharb Technologies',
   alternateName: ['الغرب تك', 'GrbSys', 'Gharb Advanced Systems & Consulting'],
   url: `${SITE}/`,
-  email: 'info@algharbtech.ma',
+  email: 'info@algharbtech.com',
   telephone: '+212708770968',
   logo: `${SITE}/assets/apple-touch-icon.png`,
   image: `${SITE}/assets/og-image.png`,
@@ -90,7 +90,7 @@ const jsonLd = JSON.stringify({
     '@type': 'ContactPoint',
     contactType: 'customer service',
     telephone: '+212708770968',
-    email: 'info@algharbtech.ma',
+    email: 'info@algharbtech.com',
     availableLanguage: ['fr', 'ar', 'en'],
   },
 }).replace(/</g, '\\u003c');
